@@ -1,1 +1,1 @@
-{"version":"0.1.78","build":78,"notes":"修复路径含百分号时界面错误；本地音质标签显示实际音质","apkUrl":"https://github.com/Jenmry/muxia-music-releases/releases/download/v0.1.78/muxia-music-0.1.78.apk"}
+{"version":"0.1.79","build":79,"notes":"音质显示统一为实际在播档位；同一首歌可下载多个音质档位","apkUrl":"https://github.com/Jenmry/muxia-music-releases/releases/download/v0.1.79/muxia-music-0.1.79.apk"}
