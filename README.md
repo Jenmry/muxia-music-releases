@@ -1,8 +1,21 @@
+<div align="center">
+
+<img src="assets/icon.png" width="128" alt="慕夏音乐图标">
+
 # 慕夏音乐
 
-一款适用于安卓手机和平板的音乐播放器，同时提供未签名的 iOS 安装包。本仓库用于发布安装包和版本说明。
+一款适用于安卓手机和平板的音乐播放器，同时提供未签名的 iOS 安装包。<br>本仓库用于发布安装包和版本说明。
 
-**[下载最新版本](https://github.com/Jenmry/muxia-music-releases/releases/latest)**
+[![release](https://img.shields.io/github/v/release/Jenmry/muxia-music-releases?label=release)](https://github.com/Jenmry/muxia-music-releases/releases/latest)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+![platform](https://img.shields.io/badge/platform-Android%20%7C%20iOS-blue)
+
+[下载](https://github.com/Jenmry/muxia-music-releases/releases/latest) · [功能](#功能) · [安装](#安装) · [首次使用](#首次使用) · [更新](#更新) · [交流群](#交流群) · [免责声明](#免责声明)
+
+</div>
+
+> [!WARNING]
+> 项目处于开发阶段，不对用户数据做担保，数据可能在版本更新时丢失。
 
 ## 功能
 
