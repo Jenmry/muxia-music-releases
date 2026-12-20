@@ -4,7 +4,7 @@
 
 # 慕夏音乐
 
-一款适用于安卓手机和平板的音乐播放器，同时提供未签名的 iOS 安装包。<br>本仓库用于发布安装包和版本说明。
+一款同时支持安卓和 iOS 的音乐播放器，适配安卓手机、安卓平板、iPhone 和 iPad。<br>本仓库用于发布安装包和版本说明，其中 iOS 安装包为未签名版本。
 
 [![release](https://img.shields.io/github/v/release/Jenmry/muxia-music-releases?label=release)](https://github.com/Jenmry/muxia-music-releases/releases/latest)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
