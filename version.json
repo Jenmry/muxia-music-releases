@@ -1,8 +1,9 @@
 {
   "version": "0.1.116",
-  "build": 116,
   "minBuild": 116,
+  "minVersion": "0.1.116",
   "notes": "慕夏音乐 v0.1.116 更新内容：\n1. 新增全屏首次使用引导，后台播放保护和所有文件访问可在引导里一次设置好；关于页新增 Telegram 交流群和问题反馈入口。\n2. 我的页新增设置搜索，输入关键字直达对应设置；本地、歌单内等搜索保留关键字高亮，在线搜索不再高亮。\n3. 本地音乐新增全盘扫描和定位当前播放，支持拼音排序，音质按文件真实码率显示，录音文件过滤更准；编辑元数据可同步修改文件名。\n4. 新增默认榜单平台、默认歌单平台设置；按网络自动选择音质默认开启（Wi-Fi 无损、流量标准）。\n5. 新增数据导出与恢复，可选密码加密备份收藏、歌单、设置、音源和字体；导出默认存到 Download/慕夏音乐/导出数据备份，文件名带日期时间。\n6. 下载默认存到 Download/慕夏音乐，失败时按具体原因提示（断网、超时、链接过期等）。\n7. 播放器新增背景沉浸样式和炫胶唱臂效果，中间播放键改为纯图标；桌面歌词重新开放，通知栏新增「词」状态图标；歌曲菜单简化，收藏紧跟下载。\n8. 最近播放新增歌单、专辑、MV 标签；歌单/专辑详情新增悬浮菜单栏，上下滑动整体渐显；小Q MV榜可正常打开。\n9. 导入、收藏歌单支持长按多选移除；更新弹窗显示安装包大小和发布时间，并按设备架构自动选包。\n10. 本次提供 arm64-v8a、armeabi-v7a、x86_64 三种安卓安装包和未签名 iOS 包，请按设备架构下载；不确定就下 arm64-v8a（绝大多数手机），32 位老设备和电视下 armeabi-v7a。",
+  "apkUrl": "https://github.com/Jenmry/muxia-music-releases/releases/download/v0.1.116/muxia-music-0.1.116-arm64-v8a.apk",
   "apkUrls": {
     "arm64-v8a": "https://github.com/Jenmry/muxia-music-releases/releases/download/v0.1.116/muxia-music-0.1.116-arm64-v8a.apk",
     "armeabi-v7a": "https://github.com/Jenmry/muxia-music-releases/releases/download/v0.1.116/muxia-music-0.1.116-armeabi-v7a.apk",
