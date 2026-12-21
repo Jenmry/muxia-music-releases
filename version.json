@@ -1,2 +1,16 @@
-{"version":"0.1.99","build":99,"notes":"慕夏音乐 v0.1.99（自 v0.1.86 以来）：新增 5 步首次使用引导；音效预设、均衡与调音空间（音量/变速/变调）；播放淡入淡出与定时关闭；横屏播放与平板分栏；三种播放器样式与新版歌曲菜单；逐字歌词等歌词体验；底部播放器收藏与全屏播放队列；每日推荐、歌单网格/列表与五种页面转场；更准确的音质档位与 MV 状态；Tab 返回先回首页。","apkUrl":"https://github.com/Jenmry/muxia-music-releases/releases/download/v0.1.99/muxia-music-0.1.99.apk"}
-
+{
+  "version": "0.1.116",
+  "build": 116,
+  "minBuild": 116,
+  "notes": "慕夏音乐 v0.1.116：修复竖屏横向歌词裁切，新增横屏多列歌词与播放页横滑切歌，优化启动速度与播放稳定性。",
+  "apkUrls": {
+    "arm64-v8a": "https://github.com/Jenmry/muxia-music-releases/releases/download/v0.1.116/muxia-music-0.1.116-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/Jenmry/muxia-music-releases/releases/download/v0.1.116/muxia-music-0.1.116-armeabi-v7a.apk",
+    "x86_64": "https://github.com/Jenmry/muxia-music-releases/releases/download/v0.1.116/muxia-music-0.1.116-x86_64.apk"
+  },
+  "apkSizes": {
+    "arm64-v8a": 25220318,
+    "armeabi-v7a": 23332072,
+    "x86_64": 26719439
+  }
+}
