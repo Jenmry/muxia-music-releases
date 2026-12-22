@@ -1,17 +1,17 @@
 {
-  "version": "0.1.116",
-  "minBuild": 116,
-  "minVersion": "0.1.116",
-  "notes": "慕夏音乐 v0.1.116 更新内容：\n1. 新增全屏首次使用引导，后台播放保护和所有文件访问可在引导里一次设置好；关于页新增 Telegram 交流群和问题反馈入口。\n2. 我的页新增设置搜索，输入关键字直达对应设置；本地、歌单内等搜索保留关键字高亮，在线搜索不再高亮。\n3. 本地音乐新增全盘扫描和定位当前播放，支持拼音排序，音质按文件真实码率显示，录音文件过滤更准；编辑元数据可同步修改文件名。\n4. 新增默认榜单平台、默认歌单平台设置；按网络自动选择音质默认开启（Wi-Fi 无损、流量标准）。\n5. 新增数据导出与恢复，可选密码加密备份收藏、歌单、设置、音源和字体；导出默认存到 Download/慕夏音乐/导出数据备份，文件名带日期时间。\n6. 下载默认存到 Download/慕夏音乐，失败时按具体原因提示（断网、超时、链接过期等）。\n7. 播放器新增背景沉浸样式和炫胶唱臂效果，中间播放键改为纯图标；桌面歌词重新开放，通知栏新增「词」状态图标；歌曲菜单简化，收藏紧跟下载。\n8. 最近播放新增歌单、专辑、MV 标签；歌单/专辑详情新增悬浮菜单栏，上下滑动整体渐显；小Q MV榜可正常打开。\n9. 导入、收藏歌单支持长按多选移除；更新弹窗显示安装包大小和发布时间，并按设备架构自动选包。\n10. 本次提供 arm64-v8a、armeabi-v7a、x86_64 三种安卓安装包和未签名 iOS 包，请按设备架构下载；不确定就下 arm64-v8a（绝大多数手机），32 位老设备和电视下 armeabi-v7a。",
-  "apkUrl": "https://github.com/Jenmry/muxia-music-releases/releases/download/v0.1.116/muxia-music-0.1.116-arm64-v8a.apk",
+  "version": "1.0.0",
+  "minBuild": 118,
+  "minVersion": "1.0.0",
+  "notes": "慕夏音乐 v1.0.0 更新内容：\n1. 慕夏音乐正式版 1.0.0 发布，感谢大家一路测试反馈。\n2. 各页面“定位当前播放歌曲”按钮统一到同一右下角位置，队列弹窗保持原样。\n3. 修复检查更新可能误报“已是最新版本”的问题。\n4. 桌面歌词配色可与 App 内歌词分开设置，且只在 App 外显示，回到 App 内不重复显示。\n5. 播放详情页图标更清晰，译文开启时有圆底标记，返回按钮更好点；播放时歌词滚动更流畅。\n6. 大文件处理更稳：无损大文件播放、编辑元数据不再闪退，编辑保存改为只处理标签部分、整首歌不占内存，编辑页按真实文件大小显示。\n7. iPad 横屏分栏左栏跟随四种播放器样式（经典、炫胶、沉浸、背景沉浸），横屏上下留白更均衡，右栏歌名和歌词位置更舒服。\n8. iOS 导出日志、导出数据备份改为系统保存对话框选位置，只保存一份，不再多留副本。\n9. 编辑元数据搜封面、搜歌词的结果不再加关键字高亮，看着更清爽。\n10. 本次提供 arm64-v8a、armeabi-v7a、x86_64 三种安卓安装包和未签名 iOS 包，请按设备架构下载；不确定就下 arm64-v8a（绝大多数手机），32 位老设备和电视下 armeabi-v7a。",
+  "apkUrl": "https://github.com/Jenmry/muxia-music-releases/releases/download/v1.0.0/muxia-music-1.0.0-arm64-v8a.apk",
   "apkUrls": {
-    "arm64-v8a": "https://github.com/Jenmry/muxia-music-releases/releases/download/v0.1.116/muxia-music-0.1.116-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/Jenmry/muxia-music-releases/releases/download/v0.1.116/muxia-music-0.1.116-armeabi-v7a.apk",
-    "x86_64": "https://github.com/Jenmry/muxia-music-releases/releases/download/v0.1.116/muxia-music-0.1.116-x86_64.apk"
+    "arm64-v8a": "https://github.com/Jenmry/muxia-music-releases/releases/download/v1.0.0/muxia-music-1.0.0-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/Jenmry/muxia-music-releases/releases/download/v1.0.0/muxia-music-1.0.0-armeabi-v7a.apk",
+    "x86_64": "https://github.com/Jenmry/muxia-music-releases/releases/download/v1.0.0/muxia-music-1.0.0-x86_64.apk"
   },
   "apkSizes": {
     "arm64-v8a": 25220318,
-    "armeabi-v7a": 23332072,
-    "x86_64": 26719439
+    "armeabi-v7a": 23348456,
+    "x86_64": 26784975
   }
 }
