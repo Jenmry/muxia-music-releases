@@ -1,18 +1,18 @@
 {
-  "version": "1.0.11",
-  "minBuild": 129,
-  "minVersion": "1.0.11",
-  "notes": "新增\n- 车机界面：横屏竖屏车机布局，歌单广场、歌手、评论、主题、字体、更多设置、歌词设置、数据备份、关于、日志、编辑元数据按车机设计适配，关于页群和反馈扫码打开\n- Cover Flow：横屏点左侧封面扇形展开，横滑选歌不切歌，点居中播放返回，点空白返回，播放暂停都有图标\n- 歌单多选：长按多选，全选、重命名、批量删除\n- 歌词偏移：每首单独调，每次 0.5 秒最多 30 秒，按歌记住\n- 屏幕方向设置：自动、横屏、竖屏\n- 滑动震动：关弱中强四档\n\n改进\n- 横屏沉浸全屏铺满，左右边距对称，分界平滑渐隐\n- iOS 换 media_kit 播放内核\n- 冷启动续播先加载再走进度，本地歌显示总时长\n- 元数据保存后原进度满音量续播，封面超时不丢原封面\n\n修复\n- 自动下一首进度卡住\n- 横屏退出状态栏文字看不见\n- iOS 锁屏切歌显示未在播放\n- 长按声音被压小\n- 冷启动白屏和红色界面错误条\n- 车机导入音源和配置选了没反应\n- 车机电视方向判定",
-  "apkUrl": "https://github.com/Jenmry/muxia-music-releases/releases/download/v1.0.11/muxia-music-1.0.11-129-arm64-v8a.apk",
-  "ipaUrl": "https://github.com/Jenmry/muxia-music-releases/releases/download/v1.0.11/muxia-music-1.0.11-129-unsigned.ipa",
+  "version": "1.0.14",
+  "minBuild": 132,
+  "minVersion": "1.0.14",
+  "notes": "新增\n· 动感歌词：星星流星滚动，当前字压缩回弹\n· 高亮方式四种 2×2 网格面板带动态预览\n· 歌词偏移面板全部歌曲生效\n· 详情页状态记忆\n· 搜索历史标签流\n\n改进\n· 歌词单行横向跟随，底部播放器和评论页逐字刷色\n· 底部菜单整行切换，封面高亮收敛\n· 导入上限 10GB，更新说明 Markdown，iOS 检查更新\n· 车机引导、顶部提示、搜索历史\n· 预测性返回默认关闭，收藏背景一致，桌面歌词小字\n· 二级面板先关一级\n\n修复\n· 全屏歌词底部菜单重影",
+  "apkUrl": "https://github.com/Jenmry/muxia-music-releases/releases/download/v1.0.14/muxia-music-1.0.14-132-arm64-v8a.apk",
+  "ipaUrl": "https://github.com/Jenmry/muxia-music-releases/releases/download/v1.0.14/muxia-music-1.0.14-132-unsigned.ipa",
   "apkUrls": {
-    "arm64-v8a": "https://github.com/Jenmry/muxia-music-releases/releases/download/v1.0.11/muxia-music-1.0.11-129-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/Jenmry/muxia-music-releases/releases/download/v1.0.11/muxia-music-1.0.11-129-armeabi-v7a.apk",
-    "x86_64": "https://github.com/Jenmry/muxia-music-releases/releases/download/v1.0.11/muxia-music-1.0.11-129-x86_64.apk"
+    "arm64-v8a": "https://github.com/Jenmry/muxia-music-releases/releases/download/v1.0.14/muxia-music-1.0.14-132-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/Jenmry/muxia-music-releases/releases/download/v1.0.14/muxia-music-1.0.14-132-armeabi-v7a.apk",
+    "x86_64": "https://github.com/Jenmry/muxia-music-releases/releases/download/v1.0.14/muxia-music-1.0.14-132-x86_64.apk"
   },
   "apkSizes": {
-    "arm64-v8a": 27596891,
-    "armeabi-v7a": 25583037,
-    "x86_64": 29250612
+    "arm64-v8a": 27989695,
+    "armeabi-v7a": 26106917,
+    "x86_64": 29708952
   }
 }
